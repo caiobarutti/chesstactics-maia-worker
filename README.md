@@ -16,6 +16,7 @@ mas SEM NENHUMA GARANTIA.
 | `src/protocol.ts` | As mensagens que o worker recebe e devolve |
 | `build.mjs` | Compilação (esbuild) |
 | `model.json` | De onde vem o modelo: repositório, commit, caminho e SHA-256 |
+| `scripts/quantize.py` | Gera o modelo reduzido dos apps de celular (pesos em 8 bits) |
 | `scripts/model.mjs`, `scripts/smoke.ts` | Baixa o modelo e confere a codificação rodando a rede em Node |
 
 ## Como compilar
@@ -38,6 +39,15 @@ do código (quem usa o pacote não precisa compilar); a compilação o gera de n
 | `maia-worker.js` | O worker, com `onnxruntime-web` e `chess.js` embutidos |
 | `ort-wasm-simd-threaded-<versão>.wasm` | Runtime ONNX, copiado sem alteração do pacote `onnxruntime-web` |
 | `THIRD-PARTY-LICENSES.txt` | Licenças das duas bibliotecas embutidas |
+
+## Modelo reduzido (apps de celular)
+
+Os apps de iPhone e Android do Strategic Pawn levam uma cópia **modificada** do modelo, com os pesos em 8 bits: 23 MB em
+vez de 46. Ela é gerada por `scripts/quantize.py` (as instruções estão no arquivo) e publicada, sob a mesma GPL-3.0, na
+versão `maia3-q8` deste repositório. SHA-256: `5b175c339de1a696b444bb180a53552e176277793efe35b9877ac16f14ea0fbd`.
+
+Em 3.001 posições de partidas rápidas do Lichess (novembro de 2026), ela acertou o lance humano em 54,55% das vezes,
+contra 54,62% da original, e escolheu o mesmo lance favorito em 98,9%.
 
 ## Como usar
 
