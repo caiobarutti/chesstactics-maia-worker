@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// Parte do worker do Maia do ChessTactics Lab (ver README.md e LICENSE na raiz do repositório).
+// Parte do worker do Maia do Strategic Pawn (ver README.md e LICENSE na raiz do repositório).
 //
 // Mensagens que o worker entende e devolve (por `postMessage`). É a única forma de falar com ele:
 // quem o usa manda uma posição e um rating e recebe os lances prováveis.

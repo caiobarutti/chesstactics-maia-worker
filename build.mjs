@@ -40,7 +40,7 @@ await build({
   legalComments: 'none',
   define: { __ORT_WASM__: JSON.stringify(wasm) },
   banner: {
-    js: `/*! chesstactics-maia-worker ${pkg.version} | GPL-3.0-only | código-fonte: https://github.com/caiobarutti/chesstactics-maia-worker | inclui onnxruntime-web ${ortVersion} (MIT) e chess.js ${chessVersion} (BSD-2-Clause): ver THIRD-PARTY-LICENSES.txt */`,
+    js: `/*! strategicpawn-maia-worker ${pkg.version} | GPL-3.0-only | código-fonte: https://github.com/caiobarutti/strategicpawn-maia-worker | inclui onnxruntime-web ${ortVersion} (MIT) e chess.js ${chessVersion} (BSD-2-Clause): ver THIRD-PARTY-LICENSES.txt */`,
   },
 })
 cpSync(join(ortDir, 'dist/ort-wasm-simd-threaded.wasm'), `dist/${wasm}`)

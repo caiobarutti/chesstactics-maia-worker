@@ -1,9 +1,9 @@
 {
-  "name": "chesstactics-maia-worker",
-  "version": "1.0.0",
+  "name": "strategicpawn-maia-worker",
+  "version": "1.0.1",
   "description": "Worker de navegador que roda a rede Maia 3: posição e rating entram, lances prováveis saem",
   "license": "GPL-3.0-only",
-  "repository": "github:caiobarutti/chesstactics-maia-worker",
+  "repository": "github:caiobarutti/strategicpawn-maia-worker",
   "type": "module",
   "files": [
     "dist",

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// Parte do worker do Maia do ChessTactics Lab (ver README.md e LICENSE na raiz do repositório).
+// Parte do worker do Maia do Strategic Pawn (ver README.md e LICENSE na raiz do repositório).
 //
 // Entrada e saída da rede Maia 3: a posição vira um tensor (64 casas x 12 peças), sempre do ponto de
 // vista de quem joga, e a saída é um valor por lance possível. Funções puras, sem a rede.

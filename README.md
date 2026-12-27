@@ -1,7 +1,7 @@
-# chesstactics-maia-worker
+# strategicpawn-maia-worker
 
 Programa que roda a rede **Maia 3** no navegador, num _Web Worker_: recebe uma posição de xadrez e um rating
-e devolve os lances que um jogador daquela faixa provavelmente faria. É usado pelo ChessTactics Lab para os
+e devolve os lances que um jogador daquela faixa provavelmente faria. É usado pelo Strategic Pawn para os
 bots "humanos", o sparring de aberturas e a preparação do repertório.
 
 Licença: **GPL-3.0** (texto completo em `LICENSE`). Este programa é distribuído na esperança de ser útil,

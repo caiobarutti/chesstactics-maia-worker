@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// Worker do Maia do ChessTactics Lab (ver README.md e LICENSE na raiz do repositório).
+// Worker do Maia do Strategic Pawn (ver README.md e LICENSE na raiz do repositório).
 //
 // Baixa o modelo Maia 3 e o runtime ONNX (WASM) uma vez, guarda os dois no Cache Storage (por isso os
 // bots humanos funcionam sem conexão depois do primeiro uso) e roda a rede fora da thread principal.
